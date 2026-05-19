@@ -24,21 +24,17 @@
 
 ```python
 class Visakan:
-    name        = "Visakan R"
+    name        = "Visakan M"
     degree      = "M.Tech — Intelligent Communication Systems Engineering"
-    institution = "VIT Vellore  |  Graduating 2026"
-    location    = "Tiruchirappalli, Tamil Nadu 🇮🇳"
+    institution = "VIT Vellore  |  Graduating 2027"
+    location    = "Vellore, Tamil Nadu 🇮🇳"
 
     research    = ["RIS-assisted AMC", "5G/6G PHY Layer", "AI/ML for Signals"]
     hardware    = ["STM32", "ARM Cortex-M", "LoRaWAN", "GPS/GSM"]
     rf_tools    = ["CST Microwave Studio", "MATLAB", "ADS"]
     ml_stack    = ["PyTorch", "TensorFlow", "Scikit-learn", "NumPy"]
     languages   = ["Python", "C", "Embedded C", "MATLAB", "Verilog", "TypeScript"]
-
-    currently   = "Seeking Research Internships @ RRI Bangalore, IIT Hyderabad"
-    fun_fact    = "I build neural nets for radios AND shoot pixels in browser games 🎮"
 ```
-
 ---
 
 ## 🚀 Featured Projects
@@ -223,8 +219,7 @@ Stack: Embedded C · STM32CubeIDE · ARM Cortex-M · UART/SPI/I2C · LoRaWAN · 
 ## 🔭 Current Focus
 
 ```
-📡  Thesis: RIS-Assisted AMC with Convolutional Autoencoder  →  targeting IEEE/Springer
-🔬  Research internships: RRI Bangalore (APSERa experiment), IIT Hyderabad (Prof. KSRM)
+📡  Thesis: RIS-Assisted AMC with Convolutional Autoencoder  →  targeting IEEE
 🛰️  Exploring 6G channel modelling and reconfigurable intelligent surfaces
 ⚡  MARL Privacy Defense: improving Nash exploitability convergence bounds
 ```
