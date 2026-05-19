@@ -206,8 +206,8 @@ Stack: Embedded C · STM32CubeIDE · ARM Cortex-M · UART/SPI/I2C · LoRaWAN · 
 
 | | |
 |---|---|
-| 🎓 | **M.Tech**, Intelligent Communication Systems Engg — *VIT Vellore* (2024–2026) |
-| 🎓 | **B.Tech**, Electronics and Communication Engg — *Karunya Institute of Technology* (2020–2024) |
+| 🎓 | **M.Tech**, Intelligent Communication Systems Engg — *VIT Vellore* (2025–2027) |
+| 🎓 | **B.Tech**, Electronics and Communication Engg — *Karunya Institute of Technology* (2021–2025) |
 | 🏅 | Deep Learning Specialization — *IIT Madras* |
 | 🏅 | CCNA Cybersecurity — *Cisco* |
 | 🏅 | AWS Cloud Foundations — *Amazon Web Services* |
