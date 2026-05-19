@@ -10,8 +10,8 @@
 
 <br/><br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/visakan-m)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:m.visakanmano@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mvisakanmano-bit)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=mvisakanmano-bit&color=7B9CFF&style=for-the-badge&label=PROFILE+VIEWS)
@@ -27,7 +27,7 @@ class Visakan:
     name        = "Visakan R"
     degree      = "M.Tech — Intelligent Communication Systems Engineering"
     institution = "VIT Vellore  |  Graduating 2026"
-    location    = "Vellore, Tamil Nadu 🇮🇳"
+    location    = "Tiruchirappalli, Tamil Nadu 🇮🇳"
 
     research    = ["RIS-assisted AMC", "5G/6G PHY Layer", "AI/ML for Signals"]
     hardware    = ["STM32", "ARM Cortex-M", "LoRaWAN", "GPS/GSM"]
@@ -223,8 +223,8 @@ Stack: Embedded C · STM32CubeIDE · ARM Cortex-M · UART/SPI/I2C · LoRaWAN · 
 ## 🔭 Current Focus
 
 ```
-📡  Thesis: RIS-Assisted AMC with Convolutional Autoencoder  →  targeting IEEE
-🔬  Research internships
+📡  Thesis: RIS-Assisted AMC with Convolutional Autoencoder  →  targeting IEEE/Springer
+🔬  Research internships: RRI Bangalore (APSERa experiment), IIT Hyderabad (Prof. KSRM)
 🛰️  Exploring 6G channel modelling and reconfigurable intelligent surfaces
 ⚡  MARL Privacy Defense: improving Nash exploitability convergence bounds
 ```
